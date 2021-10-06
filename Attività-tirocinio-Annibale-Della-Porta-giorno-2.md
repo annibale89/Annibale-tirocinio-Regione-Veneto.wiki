@@ -1,6 +1,6 @@
 05/10/2021
 
-inizio ore 9.00; pausa pranzo 13.30-14.30; uscita
+inizio ore 9.00; pausa pranzo 13.30-14.30; uscita 17.00
 
 * Inizio lavoro file di collegamento tra codici ateco settoriali e codici dei fattori di incidenza
 * inserimento dei fattori di incidenza diretta
