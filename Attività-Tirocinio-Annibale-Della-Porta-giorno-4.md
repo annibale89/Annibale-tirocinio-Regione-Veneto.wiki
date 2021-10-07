@@ -2,7 +2,7 @@
 07/10/2021
 
 
-Inizio ore 9.00; pausa pranzo 13.00-14.00
+Inizio ore 9.00; pausa pranzo 13.00-14.00; fine ore 18.00;
 
 * Continuazione lavoro su file di collegamento tra codici ateco settoriali e codici dei fattori di incidenza
 * inserimento dei fattori di incidenza diretta e indiretta allegato B DGR 1400/2017
