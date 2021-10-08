@@ -1,7 +1,7 @@
 
 08/10/2021
 
-Inizio ore 9.00; pausa pranzo 13.00 - 14.00;
+Inizio ore 9.00; pausa pranzo 13.00 - 14.00; fine ore 17.00;
 
 * Comprensione della funzione della VINCA nella approvazione di progetti, piani e interventi
 * Approfondimento conoscenza siti Natura 2000
