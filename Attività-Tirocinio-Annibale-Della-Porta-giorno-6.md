@@ -1,11 +1,11 @@
 
 11/10/2021
 
-inizio ore 9.00; 
+inizio ore 9.00; pausa pranzo 13.00 - 14.00;
 
+* Analisi della struttura della SRSvS per individuare i focus importanti
+* Analisi degli indicatori di monitoraggio per i SDGs con i vari aggiornamenti semestrali
+* Primo confronto tra indicatori regionali e nazionali
 * Comprensione della funzione della VINCA nella approvazione di progetti, piani e interventi
-* Approfondimento conoscenza siti Natura 2000
 * Continuazione lavoro su file di collegamento tra codici ateco settoriali e codici dei fattori di incidenza
 * inserimento dei fattori di incidenza diretta e indiretta allegato B DGR 1400/2017
-* Rendere tali informazioni facilmente fruibili
-* continuo lettura e analisi strategia regionale di sviluppo sostenibile
