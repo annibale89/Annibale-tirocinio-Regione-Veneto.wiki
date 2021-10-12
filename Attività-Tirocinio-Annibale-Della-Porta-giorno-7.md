@@ -1,7 +1,7 @@
 
 12/10/2021
 
-inizio ore 9.00;
+inizio ore 9.00; pausa pranzo 13.00 - 14.00; 
 
 * Analisi della struttura della SRSvS per individuare i focus importanti
 * Analisi degli indicatori di monitoraggio per i SDGs 15, 14 e 13 con i vari aggiornamenti semestrali
