@@ -1,6 +1,6 @@
 18/10/2021
 
-inizio ore 9.00; pausa pranzo 13.00 - 14.00;
+inizio ore 9.00; pausa pranzo 13.00 - 14.00; fine ore 18.30;
 
 * Analisi degli indicatori di monitoraggio per i SDGs 15, 14 e 13 con i vari aggiornamenti semestrali
 * Analisi processo di definizione internazionale e nazionale degli indicatori
