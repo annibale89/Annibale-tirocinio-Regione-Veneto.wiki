@@ -1,0 +1,11 @@
+20/10/2021
+
+inizio ore 9.00;
+
+* Analisi degli indicatori di monitoraggio per i SDGs 15
+* Analisi processo di definizione internazionale e nazionale degli indicatori
+* Confronto tra indicatori regionali e nazionali
+* Analisi formula indicatore composito per SDG utilizzata per definire il posizionamento della regione veneto rispetto alle altre regioni e alla media nazionale
+* Continuazione Lettura report consolidati ASVIS e ISTAT
+* Comprensione della funzione della VINCA nella approvazione di progetti, piani e interventi
+* Continuazione lavoro su file di collegamento tra codici ateco settoriali e codici dei fattori di incidenza
